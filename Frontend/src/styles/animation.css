@@ -1,0 +1,89 @@
+/* Page navigation */
+@keyframes pageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.page-transition {
+    animation: pageEnter 220ms ease-out both;
+}
+
+/* Buttons and clickable controls */
+.interactive-control {
+    transition:
+        background-color 180ms ease,
+        color 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease,
+        transform 150ms ease,
+        opacity 180ms ease;
+}
+
+.interactive-control:active {
+    transform: scale(0.97);
+}
+
+/* Cards */
+.interactive-card {
+    transition:
+        transform 200ms ease,
+        box-shadow 200ms ease,
+        border-color 200ms ease;
+}
+
+.interactive-card:hover {
+    transform: translateY(-2px);
+}
+
+/* Modal entrance */
+@keyframes modalEnter {
+    from {
+        opacity: 0;
+        transform: scale(0.96) translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.modal-enter {
+    animation: modalEnter 180ms ease-out both;
+}
+
+/* Dropdown entrance */
+@keyframes dropdownEnter {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dropdown-enter {
+    animation: dropdownEnter 150ms ease-out both;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

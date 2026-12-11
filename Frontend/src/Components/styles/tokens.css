@@ -1,0 +1,25 @@
+:root {
+  --ft-primary-50: #ecfdf5;
+  --ft-primary-100: #d1fae5;
+  --ft-primary-200: #a7f3d0;
+  --ft-primary-500: #10b981;
+  --ft-primary-600: #059669;
+  --ft-primary-700: #047857;
+  --ft-primary-900: #064e3b;
+
+  --ft-background: #f9fafb;
+  --ft-surface: #ffffff;
+  --ft-border: #e5e7eb;
+  --ft-text-primary: #111827;
+  --ft-text-secondary: #6b7280;
+
+  --ft-success: #16a34a;
+  --ft-warning: #d97706;
+  --ft-danger: #dc2626;
+  --ft-info: #2563eb;
+
+  --ft-radius-sm: 6px;
+  --ft-radius-md: 8px;
+  --ft-radius-lg: 12px;
+  --ft-radius-xl: 16px;
+}
